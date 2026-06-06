@@ -1,0 +1,8 @@
+[package]
+name = "while_nos_rust"
+version = "0.1.0"
+edition = "2021"
+description = "Natural Operational Semantics interpreter for the WHILE language"
+readme = "README.md"
+
+[dependencies]
